@@ -12,12 +12,12 @@ Observability`), one project per top-level folder. Run each from the `solution/`
 console command on your `PATH`.
 
 | Evidence folder | Course project → final-exercise `solution/` | Console command |
-|---|---|---|
+| --- | --- | --- |
 | `01-policy-pipeline/` | `Build a Validated, Routed Insurance Policy Extraction Pipeline/04-hitl-routing/solution/` | `policy-extractor` |
 | `02-mortgage-extraction/` | `Build a Resilient Mortgage Document Extraction System/04-validate-mathematical-consistency/solution/` | `mortgage-extract` |
 | `03-supply-chain/` | `Investigate Supply Chain Risk with Multi-Source Synthesis/03-resilient-coordinator/solution/` | `supply-chain-investigate` |
 
-```
+```txt
 capstone-submission/
 ├── reflection-brief.md            # the completed brief (provided — fill it in)
 ├── environment.txt                # `python3 --version` + OS; how you set up the venvs

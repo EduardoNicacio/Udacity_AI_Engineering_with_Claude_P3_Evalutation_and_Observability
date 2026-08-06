@@ -15,6 +15,7 @@ dist/
 .ruff_cache/
 
 # Environment
+**/.env
 .env
 .env.*
 !.env.example

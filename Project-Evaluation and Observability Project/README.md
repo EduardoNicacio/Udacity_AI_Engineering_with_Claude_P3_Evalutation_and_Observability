@@ -5,11 +5,7 @@ as you go — capture the evidence at the moment you run each system, not from m
 
 ## Where each system lives
 
-The three reference systems ship in the course repo (`cd15552 Claude AI Engineer Evaluation and
-Observability`), one project per top-level folder. Run each from the `solution/` of that project's
-**final** exercise (the `starter/` folders hold the fill-in exercises; the capstone runs the finished
-`solution/`). Install with `pip install -e ".[dev]"` from inside the solution dir, which puts the
-console command on your `PATH`.
+The three reference systems ship in the course repo `cd15552 Claude AI Engineer Evaluation and Observability`, one project per top-level folder. Run each from the `solution/` of that project's **final** exercise (the `starter/` folders hold the fill-in exercises; the capstone runs the finished `solution/`). Install with `pip install -e ".[dev]"` from inside the solution dir, which puts the console command on your `PATH`.
 
 | Evidence folder | Course project → final-exercise `solution/` | Console command |
 | --- | --- | --- |
